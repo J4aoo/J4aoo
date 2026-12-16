@@ -363,7 +363,7 @@
     <text x="630" y="1136" class="mono" font-size="14" fill="#c9d1d9">meu perfil</text>
     <rect x="630" y="1158" width="118" height="24" rx="12" fill="#000" fill-opacity=".3" stroke="#39d353" stroke-opacity=".7"/>
     <text x="644" y="1175" class="mono" font-size="12" fill="#7ee787">JavaScript</text>
-    <text x="630" y="1210" class="mono" font-size="13" fill="#8b949e"><tspan fill="#39d353">★</tspan> 0   atualizado 15 dez 2026</text>
+    <text x="630" y="1210" class="mono" font-size="13" fill="#8b949e"><tspan fill="#39d353">★</tspan> 0   atualizado 16 dez 2026</text>
     <circle cx="1066" cy="1142" r="30" fill="none" stroke="#21262d" stroke-width="8"/>
     <circle class="donut" cx="1066" cy="1142" r="30" fill="none" stroke="#f1e05a" stroke-width="8" stroke-linecap="round"
       stroke-dasharray="188.5" style="--off:0.0;--circ:188.5" transform="rotate(-90 1066 1142)"/>
